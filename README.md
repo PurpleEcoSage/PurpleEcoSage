@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" alt="Kevin Ates, dev à temps perdu, passionné à plein temps" width="100%">
+<img src="assets/banner.svg" alt="PurpleEcoSage, dev à temps perdu, passionné à plein temps" width="100%">
 
 Salut 👋 Je code sur mon temps libre, pour le plaisir de partir d'une idée et de la mettre en ligne. Sites web, applications, bots, petits outils : j'apprends en construisant, et j'aime donner un coup de main sur les projets des autres.
 
